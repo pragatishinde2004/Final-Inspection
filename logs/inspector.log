@@ -1,0 +1,25 @@
+2026-12-16 17:25:51,570 WARNING ui: Low disk space - good images paused, defects still saved
+2026-12-16 17:25:51,570 INFO ui: heartbeat temp=42C ram_free=91% usb_free=9%
+2026-12-16 17:25:51,676 INFO main: App started
+2026-12-16 17:25:52,555 INFO picamera2.picamera2: Initialization successful.
+2026-12-16 17:25:52,556 INFO picamera2.picamera2: Camera now open.
+2026-12-16 17:25:52,558 INFO picamera2.picamera2: Camera configuration has been adjusted!
+2026-12-16 17:25:52,558 INFO picamera2.picamera2: Configuration successful!
+2026-12-16 17:25:52,574 INFO picamera2.picamera2: Camera started
+2026-12-16 17:25:52,575 INFO worker: Camera started
+2026-12-16 17:26:07,081 INFO worker: Defect model ready
+2026-12-16 17:26:07,860 INFO worker: Width model ready
+2026-12-16 17:26:10,110 INFO ui: Run 23 started
+2026-12-16 17:34:52,276 WARNING applog: Previous session ended WITHOUT a recorded shutdown reason (power cut, kill or crash). It was: RUNNING since 2026-12-16 17:25:48
+2026-12-16 17:34:55,352 WARNING ui: Low disk space - good images paused, defects still saved
+2026-12-16 17:34:55,353 INFO ui: heartbeat temp=47C ram_free=90% usb_free=9%
+2026-12-16 17:34:55,452 INFO main: App started
+2026-12-16 17:34:56,316 INFO picamera2.picamera2: Initialization successful.
+2026-12-16 17:34:56,316 INFO picamera2.picamera2: Camera now open.
+2026-12-16 17:34:56,318 INFO picamera2.picamera2: Camera configuration has been adjusted!
+2026-12-16 17:34:56,319 INFO picamera2.picamera2: Configuration successful!
+2026-12-16 17:34:56,335 INFO picamera2.picamera2: Camera started
+2026-12-16 17:34:56,335 INFO worker: Camera started
+2026-12-16 17:35:10,797 INFO worker: Defect model ready
+2026-12-16 17:35:11,575 INFO worker: Width model ready
+2026-12-16 17:44:55,672 INFO ui: heartbeat temp=48C ram_free=86% usb_free=9%
