@@ -26,8 +26,10 @@ COMBO = ("QComboBox{font-size:26px;font-weight:bold;padding:12px 20px;border-rad
          "QComboBox::drop-down{border:none;width:50px;}"
          "QComboBox::down-arrow{image:url(%s);width:26px;height:16px;margin-right:12px;}"
          "QComboBox QAbstractItemView{font-size:26px;background:white;color:#212121;"
-         "selection-background-color:#1565c0;selection-color:white;outline:0;}"
-         "QComboBox QAbstractItemView::item{min-height:58px;padding-left:12px;}") % ARROW
+         "selection-background-color:#1565c0;selection-color:white;outline:0;border:none;}"
+         "QComboBox QAbstractItemView::item{min-height:58px;padding-left:12px;background:white;color:#212121;}"
+         "QComboBox QAbstractItemView::item:hover{background:#e3f2fd;color:#212121;}"
+         "QComboBox QAbstractItemView::item:selected{background:#1565c0;color:white;}") % ARROW
 
 
 
@@ -318,6 +320,7 @@ class MainWindow(QWidget):
         dlg = Dashboard(self)
         dlg.showFullScreen()
         dlg.exec_()
+        self.showFullScreen()
 
     def shutdown(self):
         if QMessageBox.question(self, "Shutdown", "Shut down the Raspberry Pi?") == QMessageBox.Yes:
