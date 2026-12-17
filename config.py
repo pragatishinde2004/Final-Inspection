@@ -49,7 +49,7 @@ SEGMENT_MODEL_PATH = Path(__file__).parent / "seg_best.pt"
 CAPTURE_SIZE = (1456, 1088)     # the camera runs at this size (width calibration was done here).
                                 # The defect model gets the same frame shrunk to CAMERA_SIZE (640x480).
 MM_PER_PIXEL = 0.03136          # at 1456x1088 -- verify at your working distance
-SEG_IMGSZ = 960
+SEG_IMGSZ = 640
 SEG_RETINA_MASKS = True
 SEG_CONF = 0.25
 SEG_END_TRIM = 0.05             # ignore 5% at each end of a strip
@@ -69,5 +69,5 @@ DEFAULT_HEIGHT = "bottom"
 # --- live display ---
 DISPLAY_WIDTH = 728             # live view is drawn at this width (camera frame is 1456 wide)
 DISPLAY_FPS = 20                # how often the live view is refreshed
-STALE_FACTOR = 0.8              # hide overlays once older than 0.8x the inference time...
-STALE_MIN_SEC = 2.0             # ...but never less than this
+STALE_FACTOR = 1.5              # hide overlays once older than 1.5x the inference time...
+STALE_MIN_SEC = 0.5             # ...but never less than this
